@@ -1,7 +1,3 @@
-<h1 align="center">Hello, I'm Sean</h1>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sean-reyes&label=Profile%20views&color=0e75b6&style=flat" alt="sean-reyes" /> </p>
-
 - 🔭 I’m currently working on [medimg](github.com/sean-reyes/medimg)
 
 - 🌱 I’m currently learning **C++**
