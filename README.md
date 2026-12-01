@@ -18,10 +18,5 @@
 </p>
 
 <p align="left">
-  <img src="https://YOUR-APP.vercel.app/api/top-langs?username=sean-reyes&layout=compact&theme=dark" alt="Top languages" />
-  <img src="https://YOUR-APP.vercel.app/api?username=sean-reyes&show_icons=true&theme=dark" alt="GitHub stats" />
-</p>
-
-<p align="left">
   <img src="https://streak-stats.demolab.com/?user=sean-reyes&theme=dark" alt="GitHub streak" />
 </p>
