@@ -3,6 +3,6 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sean-reyes&show_icons=true&locale=en&layout=compact" alt="sean-reyes" /></p>
 
-<!-- <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sean-reyes&show_icons=true&locale=en" alt="sean-reyes" /></p> -->
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sean-reyes&show_icons=true&locale=en" alt="sean-reyes" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sean-reyes&" alt="sean-reyes" /></p>
